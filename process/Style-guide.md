@@ -223,6 +223,8 @@ class SampleClass:
 
 ### Event data attributes
 
+Note that traceability of event data attributes is important, therefore avoid the use of `setattr()` on event data attributes.
+
 Data type:
 
 * event data attribute containers (objects) must define an unique data_type e.g. "windows:evtx:record". This data type is also used by the timeline and formatters.
