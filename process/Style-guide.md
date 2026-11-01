@@ -265,6 +265,7 @@ Attribute usage:
 
 * Only use mock when really necessary
 * Do not mix performance (bench or benchmark) tests with unit (functional or behavioral) tests
+* When writing tests that involve checking command line output, be aware that Plaso uses argparse which can output terminal colors for Python 3.14 and later. Use `os.environ["NO_COLOR"] = "1"` or equivalent to disable terminal colors in tests.
 
 ## Test data
 
